@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Rental Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> Car Rental Management System</h1>
+
+  <div class="form">
+    <h2>Add New Car</h2>
+    <input id="model" placeholder="Model">
+    <input id="brand" placeholder="Brand">
+    <input id="year" type="number" placeholder="Year">
+    <input id="rent" type="number" placeholder="Rent per Day">
+    <button onclick="addCar()">Add Car</button>
+  </div>
+
+  <h2>All Cars</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Model</th>
+        <th>Brand</th>
+        <th>Year</th>
+        <th>Rent/Day</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="cars"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
